@@ -1,2 +1,2 @@
 netmiko==4.8.0
-PyYAML>=6.0.4
+PyYAML>=6.0.5
